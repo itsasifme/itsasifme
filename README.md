@@ -10,13 +10,14 @@
 
 </div>
 
-> 🚀 I build travel booking systems that stay fast and correct under heavy traffic, and the cloud infrastructure they run on. 7+ years in backend engineering, and I've led teams of up to 30+ engineers.
+> 🚀 I build scalable web applications that stay fast and correct under heavy traffic, and the cloud infrastructure they run on. 7+ years in backend engineering, much of it on large online travel platforms, and I've led teams of up to 30+ engineers.
 
 ## ⚡ What I'm good at
 
 | Strength | Proof |
 | :--- | :--- |
-| ✈️ **High-traffic booking systems** | Airline and hotel booking for 100,000+ concurrent users at [skyticket.jp](https://skyticket.jp) |
+| 📈 **Scalable web applications** | Services built for 100,000+ concurrent users, like the airline and hotel booking platform at [skyticket.jp](https://skyticket.jp) |
+| 🧩 **System design and architecture** | Moving a large monolith to microservices with Laravel, Go and AWS, using Kafka for events and Elasticsearch for search |
 | ☁️ **Cloud infrastructure, end to end** | Terraform, Kubernetes, Argo CD and GitHub Actions on AWS, at work and in [terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery) and [laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local) |
 | 🔒 **Correct systems under load** | Row locks, idempotency keys and integer money in [p2p-wallet](https://github.com/itsasifme/p2p-wallet) |
 | 🐹 **Concurrency in Go** | [go-mastery](https://github.com/itsasifme/go-mastery), a deep dive into goroutines, channels and sync |
