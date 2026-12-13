@@ -1,32 +1,18 @@
 <div align="center">
 
-# Md Asif Rahman
+<img src="assets/banner.webp" alt="Backend meets cloud. Cloud-Infra and Backend Engineer with 7+ years. AWS, Docker, Kubernetes, GitHub Actions, Argo CD, Terraform, Go, Gin, PHP, Laravel, Nginx, Kafka, MySQL, Redis, Linux, Prometheus, Grafana and ELK Stack." width="100%" />
 
-**Backend Architect · Go · AWS · Kubernetes**
+## Hi, I'm Md Asif Rahman
 
-I build backend systems for travel booking at scale.
+**Assistant Manager, Engineering · Backend Architect** at Adventure Dhaka Ltd
 
-<samp>
-<a href="https://itsasif.me">itsasif.me</a> ·
-<a href="https://linkedin.com/in/itsasifme">linkedin</a> ·
-<a href="https://www.hackerrank.com/profile/itsasifme">hackerrank</a>
-</samp>
-
-<br/><br/>
-
-[![AWS Certified Solutions Architect](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://itsasif.me)
-[![Certified ScrumMaster](https://img.shields.io/badge/Scrum_Alliance-CSM®-009FDA?style=flat-square)](https://itsasif.me)
-[![HackerRank](https://img.shields.io/badge/HackerRank-5★-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/itsasifme)
+[![Website](https://img.shields.io/badge/itsasif.me-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itsasif.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsasifme)
+[![HackerRank](https://img.shields.io/badge/HackerRank-5★-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/itsasifme)
 
 </div>
 
----
-
-### About
-
-**Assistant Manager, Engineering · Backend Architect** at Adventure Dhaka Ltd.
-
-I've led engineering teams of up to 30+ people, and I'm the lead backend architect for [skyticket.jp](https://skyticket.jp), a major Japanese online travel agency. We build airline (NDC and GDS) and hotel services, and we're moving them from a monolith to microservices with Laravel, Go and AWS.
+> I've spent 7+ years building backend systems for travel booking, and I've led engineering teams of up to 30+ people. Today I'm the lead backend architect for [skyticket.jp](https://skyticket.jp), a major Japanese online travel agency.
 
 <div align="center">
 
@@ -36,63 +22,117 @@ I've led engineering teams of up to 30+ people, and I'm the lead backend archite
 
 </div>
 
-### What I work on
-
-| Area | Details |
-| :--- | :--- |
-| **Travel systems** | Airline booking through NDC and GDS, hotel content, search with Elasticsearch, events with Kafka |
-| **Architecture** | Microservices migration with Laravel, Go and AWS |
-| **Leadership** | Led teams of up to 30+ engineers. Scrum, code review and mentoring |
-
-### Stack
-
-```go
-var stack = map[string][]string{
-	"languages":  {"Go", "PHP", "SQL"},
-	"frameworks": {"Laravel", "Gin"},
-	"data":       {"PostgreSQL", "MySQL", "Redis", "Kafka", "Elasticsearch"},
-	"cloud":      {"AWS", "Terraform", "Docker", "Kubernetes", "GitHub Actions"},
-}
-```
-
 ---
 
-### Projects
+## 💼 Work
 
-**Go**
+Production systems I design and lead at Adventure Dhaka Ltd.
 
-| Project | What it shows |
+| Project | My role and what it does |
 | :--- | :--- |
-| [go-mastery](https://github.com/itsasifme/go-mastery) | Go idioms, concurrency patterns and the standard library, with runnable examples |
-| [data-structures-algorithms](https://github.com/itsasifme/data-structures-algorithms) | Lists, hash maps, trees, heaps, graphs and sorting in Go |
-
-**Cloud & Kubernetes**
-
-| Project | What it shows |
-| :--- | :--- |
-| [terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery) | AWS with Terraform: dev, staging and prod, reusable modules, S3 remote state |
-| [laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local) | Laravel on a local kind cluster with one command, with CI that runs on kind |
-
-**Backend & Laravel**
-
-| Project | What it shows |
-| :--- | :--- |
-| [p2p-wallet](https://github.com/itsasifme/p2p-wallet) | No double spends: row locks, idempotency keys and money in integer cents |
-| [laravel-sanctum-auth-api](https://github.com/itsasifme/laravel-sanctum-auth-api) | Laravel 12 API with roles, Docker, PHPUnit, Larastan and CI |
-| [php-design-patterns](https://github.com/itsasifme/php-design-patterns) | Creational, structural and behavioral patterns, each with a demo |
-
-### Now
-
-- Adding ALB, ECS Fargate and RDS to terraform-aws-mastery
-- Writing more Go concurrency examples in go-mastery
+| **[skyticket.jp](https://skyticket.jp) · Airline booking** | Lead backend architect. Airline search and booking through NDC and GDS, for a major Japanese online travel agency |
+| **skyticket.jp · Hotel platform** | Hotel content and booking services in Go, with search on Elasticsearch and events on Kafka |
+| **Microservices migration** | Moving a large monolith to microservices with Laravel, Go and AWS |
+| **Team leadership** | Led teams of up to 30+ engineers. Scrum (CSM®), code review and mentoring |
 
 <details>
 <summary><b>Earlier work</b></summary>
 
 <br/>
 
-- Aviation ticketing handling 1,000+ transactions an hour
-- ERP systems
-- Raised test coverage to 90%
+| Project | What I did |
+| :--- | :--- |
+| **Aviation ticketing** | Built a ticketing system that handled 1,000+ transactions an hour |
+| **ERP systems** | Built business ERP modules |
+| **Quality** | Raised test coverage to 90% |
 
 </details>
+
+---
+
+## 🛠 Personal projects
+
+Open-source work where I go deep on one topic at a time.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[go-mastery](https://github.com/itsasifme/go-mastery)**<br/>
+Go idioms, concurrency patterns and the standard library, with runnable examples.<br/><br/>
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Concurrency](https://img.shields.io/badge/-Concurrency-334155?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+**[terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery)**<br/>
+AWS with Terraform: dev, staging and prod, reusable modules and S3 remote state.<br/><br/>
+![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local)**<br/>
+Laravel on a local Kubernetes cluster with one command, with CI that runs on kind.<br/><br/>
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+**[p2p-wallet](https://github.com/itsasifme/p2p-wallet)**<br/>
+A wallet that can't double spend: row locks, idempotency keys and money in integer cents.<br/><br/>
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Vue](https://img.shields.io/badge/-Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[laravel-passport-personal-token-api](https://github.com/itsasifme/laravel-passport-personal-token-api)**<br/>
+Laravel 12 API deployed to EKS with Kustomize and Argo CD, with roles and PHPUnit tests.<br/><br/>
+![Argo CD](https://img.shields.io/badge/-Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+**[laravel-sanctum-auth-api](https://github.com/itsasifme/laravel-sanctum-auth-api)**<br/>
+Laravel 12 API with roles, Docker, PHPUnit, Larastan and a full CI pipeline.<br/><br/>
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[php-design-patterns](https://github.com/itsasifme/php-design-patterns)**<br/>
+Creational, structural and behavioral design patterns, each with a runnable demo.<br/><br/>
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![OOP](https://img.shields.io/badge/-OOP-334155?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+**[data-structures-algorithms](https://github.com/itsasifme/data-structures-algorithms)**<br/>
+Lists, hash maps, trees, heaps, graphs and sorting, written from scratch in Go.<br/><br/>
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![DSA](https://img.shields.io/badge/-DSA-334155?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+<samp>Backend meets cloud · <a href="https://itsasif.me">itsasif.me</a></samp>
+
+</div>
