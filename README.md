@@ -2,21 +2,29 @@
 
 <img src="assets/banner.webp" alt="Backend meets cloud. Cloud-Infra and Backend Engineer with 7+ years. AWS, Docker, Kubernetes, GitHub Actions, Argo CD, Terraform, Go, Gin, PHP, Laravel, Nginx, Kafka, MySQL, Redis, Linux, Prometheus, Grafana and ELK Stack." width="100%" />
 
-## Hi, I'm Md Asif Rahman
+## Hi, I'm Md Asif Rahman 👋
 
-### Cloud-Infra & Backend Engineer
-
-Assistant Manager, Engineering at Adventure Dhaka Ltd
+### ☁️ Cloud-Infra & Backend Engineer
 
 [![Website](https://img.shields.io/badge/itsasif.me-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itsasif.me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsasifme) [![HackerRank](https://img.shields.io/badge/HackerRank-5★-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/itsasifme)
 
 </div>
 
-> I've spent 7+ years building backend systems for travel booking and the AWS infrastructure they run on, and I've led engineering teams of up to 30+ people. Today I'm the lead backend architect for [skyticket.jp](https://skyticket.jp), a major Japanese online travel agency.
+> 🚀 I build travel booking systems that stay fast and correct under heavy traffic, and the cloud infrastructure they run on. 7+ years in backend engineering, and I've led teams of up to 30+ engineers.
+
+## ⚡ What I'm good at
+
+| Strength | Proof |
+| :--- | :--- |
+| ✈️ **High-traffic booking systems** | Airline and hotel booking for 100,000+ concurrent users at [skyticket.jp](https://skyticket.jp) |
+| ☁️ **Cloud infrastructure, end to end** | Terraform, Kubernetes, Argo CD and GitHub Actions on AWS, at work and in [terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery) and [laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local) |
+| 🔒 **Correct systems under load** | Row locks, idempotency keys and integer money in [p2p-wallet](https://github.com/itsasifme/p2p-wallet) |
+| 🐹 **Concurrency in Go** | [go-mastery](https://github.com/itsasifme/go-mastery), a deep dive into goroutines, channels and sync |
+| 👥 **Leading engineering teams** | Led teams of up to 30+ engineers, as a Certified ScrumMaster® |
 
 <div align="center">
 
-| 7+ years | 100,000+ | 30+ engineers | 1,000+ / hour |
+| 📅 7+ years | 👥 100,000+ | 🧑‍💻 30+ engineers | ⚡ 1,000+ / hour |
 |:---:|:---:|:---:|:---:|
 | in backend engineering | concurrent users served | largest team I've led | ticketing transactions, earlier role |
 
@@ -45,25 +53,25 @@ Assistant Manager, Engineering at Adventure Dhaka Ltd
 
 ## 💼 Work
 
-Production systems I design and lead at Adventure Dhaka Ltd.
+**Assistant Manager, Engineering** at Adventure Dhaka Ltd · lead backend architect for [skyticket.jp](https://skyticket.jp)
 
 | Project | My role and what it does |
 | :--- | :--- |
-| **[skyticket.jp](https://skyticket.jp) · Airline booking** | Lead backend architect. Airline search and booking through NDC and GDS, for a major Japanese online travel agency |
-| **skyticket.jp · Hotel platform** | Hotel content and booking services in Go, with search on Elasticsearch and events on Kafka |
-| **Microservices migration** | Moving a large monolith to microservices with Laravel, Go and AWS |
-| **Cloud infrastructure** | AWS infrastructure as code with Terraform, services on Kubernetes deployed with Argo CD, and CI/CD with GitHub Actions |
-| **Team leadership** | Led teams of up to 30+ engineers. Scrum (CSM®), code review and mentoring |
+| ✈️ **[skyticket.jp](https://skyticket.jp) · Airline booking** | Airline search and booking through NDC and GDS, for a major Japanese online travel agency |
+| 🏨 **skyticket.jp · Hotel platform** | Hotel content and booking services in Go, with search on Elasticsearch and events on Kafka |
+| 🧩 **Microservices migration** | Moving a large monolith to microservices with Laravel, Go and AWS |
+| ☁️ **Cloud infrastructure** | AWS infrastructure as code with Terraform, services on Kubernetes deployed with Argo CD, and CI/CD with GitHub Actions |
+| 👥 **Team leadership** | Led teams of up to 30+ engineers. Scrum (CSM®), code review and mentoring |
 
 <details>
-<summary><b>Earlier work</b></summary>
+<summary><b>🕰️ Earlier work</b></summary>
 
 <br/>
 
 | Project | What I did |
 | :--- | :--- |
-| **Aviation ticketing** | Built a ticketing system that handled 1,000+ transactions an hour |
-| **ERP systems** | Built business ERP modules |
+| 🎫 **Aviation ticketing** | Built a ticketing system that handled 1,000+ transactions an hour |
+| 🏢 **ERP systems** | Built business ERP modules |
 
 </details>
 
@@ -71,20 +79,20 @@ Production systems I design and lead at Adventure Dhaka Ltd.
 
 ## 🛠 Personal projects
 
-Open-source work where I go deep on one topic at a time.
+🔬 Open-source work where I go deep on one topic at a time.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[go-mastery](https://github.com/itsasifme/go-mastery)**<br/>
+🐹 **[go-mastery](https://github.com/itsasifme/go-mastery)**<br/>
 Go idioms, concurrency patterns and the standard library, with runnable examples.<br/><br/>
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Concurrency](https://img.shields.io/badge/-Concurrency-334155?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-**[terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery)**<br/>
+🏗️ **[terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery)**<br/>
 AWS with Terraform: dev, staging and prod, reusable modules and S3 remote state.<br/><br/>
 ![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 
@@ -93,14 +101,14 @@ AWS with Terraform: dev, staging and prod, reusable modules and S3 remote state.
 <tr>
 <td width="50%" valign="top">
 
-**[laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local)**<br/>
+☸️ **[laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local)**<br/>
 Laravel on a local Kubernetes cluster with one command, with CI that runs on kind.<br/><br/>
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
-**[p2p-wallet](https://github.com/itsasifme/p2p-wallet)**<br/>
+💸 **[p2p-wallet](https://github.com/itsasifme/p2p-wallet)**<br/>
 A wallet that can't double spend: row locks, idempotency keys and money in integer cents.<br/><br/>
 ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Vue](https://img.shields.io/badge/-Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 
@@ -109,14 +117,14 @@ A wallet that can't double spend: row locks, idempotency keys and money in integ
 <tr>
 <td width="50%" valign="top">
 
-**[laravel-passport-personal-token-api](https://github.com/itsasifme/laravel-passport-personal-token-api)**<br/>
+🔐 **[laravel-passport-personal-token-api](https://github.com/itsasifme/laravel-passport-personal-token-api)**<br/>
 Laravel 12 API deployed to EKS with Kustomize and Argo CD, with roles and PHPUnit tests.<br/><br/>
 ![Argo CD](https://img.shields.io/badge/-Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white) ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
-**[laravel-sanctum-auth-api](https://github.com/itsasifme/laravel-sanctum-auth-api)**<br/>
+🛡️ **[laravel-sanctum-auth-api](https://github.com/itsasifme/laravel-sanctum-auth-api)**<br/>
 Laravel 12 API with roles, Docker, PHPUnit, Larastan and a full CI pipeline.<br/><br/>
 ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
@@ -125,14 +133,14 @@ Laravel 12 API with roles, Docker, PHPUnit, Larastan and a full CI pipeline.<br/
 <tr>
 <td width="50%" valign="top">
 
-**[php-design-patterns](https://github.com/itsasifme/php-design-patterns)**<br/>
+🧱 **[php-design-patterns](https://github.com/itsasifme/php-design-patterns)**<br/>
 Creational, structural and behavioral design patterns, each with a runnable demo.<br/><br/>
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![OOP](https://img.shields.io/badge/-OOP-334155?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-**[php-solid-principles](https://github.com/itsasifme/php-solid-principles)**<br/>
+📐 **[php-solid-principles](https://github.com/itsasifme/php-solid-principles)**<br/>
 SOLID principles in PHP, with a bad and a good example for each, built around a payment system.<br/><br/>
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![SOLID](https://img.shields.io/badge/-SOLID-334155?style=flat-square)
 
@@ -144,6 +152,6 @@ SOLID principles in PHP, with a bad and a good example for each, built around a 
 
 <div align="center">
 
-<samp>Backend meets cloud · <a href="https://itsasif.me">itsasif.me</a></samp>
+<samp>☁️ Backend meets cloud · <a href="https://itsasif.me">itsasif.me</a></samp>
 
 </div>
