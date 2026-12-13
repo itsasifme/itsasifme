@@ -20,7 +20,7 @@
 | 🧩 **System design and architecture** | Moving a large monolith to microservices with Laravel, Go and AWS, using Kafka for events and Elasticsearch for search |
 | ☁️ **Cloud infrastructure, end to end** | Terraform, Kubernetes, Argo CD and GitHub Actions on AWS, at work and in [terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery) and [laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local) |
 | 🔒 **Correct systems under load** | Row locks, idempotency keys and integer money in [p2p-wallet](https://github.com/itsasifme/p2p-wallet) |
-| 🐹 **Concurrency in Go** | [go-mastery](https://github.com/itsasifme/go-mastery), a deep dive into goroutines, channels and sync |
+| <img src="assets/go.svg" alt="Go" height="14" /> **Concurrency in Go** | [go-mastery](https://github.com/itsasifme/go-mastery), a deep dive into goroutines, channels and sync |
 | 👥 **Leading engineering teams** | Led teams of up to 30+ engineers, as a Certified ScrumMaster® |
 
 <div align="center">
