@@ -37,15 +37,20 @@
 
 <table align="center">
 <tr>
-<td align="center" width="300">
+<td align="center" width="33%">
 <img src="assets/aws-saa.png" alt="AWS Certified Solutions Architect – Associate badge" height="120" /><br/><br/>
 <b>AWS Certified Solutions Architect – Associate</b><br/>
 <sub>Amazon Web Services</sub>
 </td>
-<td align="center" width="300">
+<td align="center" width="33%">
 <img src="assets/scrum-alliance.svg" alt="Scrum Alliance logo" height="120" /><br/><br/>
 <b>Certified ScrumMaster® (CSM)</b><br/>
 <sub>Scrum Alliance</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.hackerrank.com/certificates/058979d5bc61"><img src="assets/hackerrank.svg" alt="HackerRank logo" height="120" /></a><br/><br/>
+<b><a href="https://www.hackerrank.com/certificates/058979d5bc61">SQL (Advanced)</a></b><br/>
+<sub>HackerRank</sub>
 </td>
 </tr>
 </table>
