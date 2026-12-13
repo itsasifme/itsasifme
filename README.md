@@ -6,9 +6,7 @@
 
 **Assistant Manager, Engineering · Backend Architect** at Adventure Dhaka Ltd
 
-[![Website](https://img.shields.io/badge/itsasif.me-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itsasif.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsasifme)
-[![HackerRank](https://img.shields.io/badge/HackerRank-5★-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/itsasifme)
+[![Website](https://img.shields.io/badge/itsasif.me-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itsasif.me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsasifme) [![HackerRank](https://img.shields.io/badge/HackerRank-5★-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/itsasifme)
 
 </div>
 
@@ -59,16 +57,14 @@ Open-source work where I go deep on one topic at a time.
 
 **[go-mastery](https://github.com/itsasifme/go-mastery)**<br/>
 Go idioms, concurrency patterns and the standard library, with runnable examples.<br/><br/>
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Concurrency](https://img.shields.io/badge/-Concurrency-334155?style=flat-square)
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Concurrency](https://img.shields.io/badge/-Concurrency-334155?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
 **[terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery)**<br/>
 AWS with Terraform: dev, staging and prod, reusable modules and S3 remote state.<br/><br/>
-![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 
 </td>
 </tr>
@@ -77,16 +73,14 @@ AWS with Terraform: dev, staging and prod, reusable modules and S3 remote state.
 
 **[laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local)**<br/>
 Laravel on a local Kubernetes cluster with one command, with CI that runs on kind.<br/><br/>
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
 **[p2p-wallet](https://github.com/itsasifme/p2p-wallet)**<br/>
 A wallet that can't double spend: row locks, idempotency keys and money in integer cents.<br/><br/>
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Vue](https://img.shields.io/badge/-Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Vue](https://img.shields.io/badge/-Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 
 </td>
 </tr>
@@ -95,16 +89,14 @@ A wallet that can't double spend: row locks, idempotency keys and money in integ
 
 **[laravel-passport-personal-token-api](https://github.com/itsasifme/laravel-passport-personal-token-api)**<br/>
 Laravel 12 API deployed to EKS with Kustomize and Argo CD, with roles and PHPUnit tests.<br/><br/>
-![Argo CD](https://img.shields.io/badge/-Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Argo CD](https://img.shields.io/badge/-Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white) ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
 **[laravel-sanctum-auth-api](https://github.com/itsasifme/laravel-sanctum-auth-api)**<br/>
 Laravel 12 API with roles, Docker, PHPUnit, Larastan and a full CI pipeline.<br/><br/>
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 </td>
 </tr>
@@ -113,16 +105,14 @@ Laravel 12 API with roles, Docker, PHPUnit, Larastan and a full CI pipeline.<br/
 
 **[php-design-patterns](https://github.com/itsasifme/php-design-patterns)**<br/>
 Creational, structural and behavioral design patterns, each with a runnable demo.<br/><br/>
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![OOP](https://img.shields.io/badge/-OOP-334155?style=flat-square)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![OOP](https://img.shields.io/badge/-OOP-334155?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
 **[data-structures-algorithms](https://github.com/itsasifme/data-structures-algorithms)**<br/>
 Lists, hash maps, trees, heaps, graphs and sorting, written from scratch in Go.<br/><br/>
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![DSA](https://img.shields.io/badge/-DSA-334155?style=flat-square)
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![DSA](https://img.shields.io/badge/-DSA-334155?style=flat-square)
 
 </td>
 </tr>
