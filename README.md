@@ -2,11 +2,11 @@
 
 <img src="assets/banner.webp" alt="Backend meets cloud. Cloud-Infra and Backend Engineer with 7+ years. AWS, Docker, Kubernetes, GitHub Actions, Argo CD, Terraform, Go, Gin, PHP, Laravel, Nginx, Kafka, MySQL, Redis, Linux, Prometheus, Grafana and ELK Stack." width="100%" />
 
-## Hi, I'm Md Asif Rahman 👋
+## Hi, I'm Md. Asif Rahman 👋
 
 ### ☁️ Cloud-Infra & Backend Engineer
 
-[![Website](https://img.shields.io/badge/itsasif.me-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itsasif.me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsasifme) [![HackerRank](https://img.shields.io/badge/HackerRank-5★-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/itsasifme)
+[![Website](https://img.shields.io/badge/itsasif.me-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itsasif.me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6TTcuMTE5IDIwLjQ1MkgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==)](https://linkedin.com/in/itsasifme) [![HackerRank 5 stars in Problem Solving and SQL](https://img.shields.io/badge/HackerRank-5★_Problem_Solving_·_SQL-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/itsasifme)
 
 </div>
 
@@ -100,7 +100,7 @@ Go idioms, concurrency patterns and the standard library, with runnable examples
 
 🏗️ **[terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery)**<br/>
 AWS with Terraform: dev, staging and prod, reusable modules and S3 remote state.<br/><br/>
-![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square)
 
 </td>
 </tr>
