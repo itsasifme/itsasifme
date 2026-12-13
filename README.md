@@ -12,7 +12,7 @@
 
 </div>
 
-> 🚀 Hi! I'm a backend engineer who also enjoys the cloud side of things. For 7+ years I've built and run busy travel booking sites, working mostly with Go, Laravel, AWS and Kubernetes. I've also led teams of up to 30+ engineers.
+> 🚀 I'm a backend engineer who also enjoys the cloud side of things. For 7+ years I've built and run busy travel booking sites, working mostly with Go, Laravel, AWS and Kubernetes. I've also led teams of up to 30+ engineers.
 
 ## ⚡ What I'm good at
 
