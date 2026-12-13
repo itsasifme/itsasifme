@@ -1,32 +1,59 @@
+<div align="center">
+
 # Md Asif Rahman
 
-**Assistant Manager, Engineering · Backend Architect** at Adventure Dhaka Ltd
+**Backend Architect · Go · AWS · Kubernetes**
 
 I build backend systems for travel booking at scale.
 
-For 7+ years I have worked on backend systems, mostly in travel. Today I lead a team of 8 engineers and am the lead backend architect for [skyticket.jp](https://skyticket.jp), a major Japanese online travel agency. We build airline (NDC and GDS) and hotel services that serve 100,000+ concurrent users.
+<samp>
+<a href="https://itsasif.me">itsasif.me</a> ·
+<a href="https://linkedin.com/in/itsasifme">linkedin</a> ·
+<a href="https://www.hackerrank.com/profile/itsasifme">hackerrank</a>
+</samp>
+
+<br/><br/>
+
+[![AWS Certified Solutions Architect](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://itsasif.me)
+[![Certified ScrumMaster](https://img.shields.io/badge/Scrum_Alliance-CSM®-009FDA?style=flat-square)](https://itsasif.me)
+[![HackerRank](https://img.shields.io/badge/HackerRank-5★-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/itsasifme)
+
+</div>
 
 ---
+
+### About
+
+**Assistant Manager, Engineering · Backend Architect** at Adventure Dhaka Ltd.
+
+I've led engineering teams of up to 30+ people, and today I lead a team of 8. I'm the lead backend architect for [skyticket.jp](https://skyticket.jp), a major Japanese online travel agency. We build airline (NDC and GDS) and hotel services, and we're moving them from a monolith to microservices with Laravel, Go and AWS.
+
+<div align="center">
+
+| 7+ years | 100,000+ | 30+ engineers | 1,000+ / hour |
+|:---:|:---:|:---:|:---:|
+| in backend engineering | concurrent users served | largest team I've led | ticketing transactions, earlier role |
+
+</div>
 
 ### What I work on
 
 | Area | Details |
 | :--- | :--- |
-| **Travel systems** | Airline booking through NDC and GDS, hotel content management, search with Elasticsearch, events with Kafka |
+| **Travel systems** | Airline booking through NDC and GDS, hotel content, search with Elasticsearch, events with Kafka |
 | **Architecture** | Microservices migration with Laravel, Go and AWS |
-| **Leadership** | Leading a team of 8, Scrum (CSM®), code review and mentoring |
-| **Earlier** | Aviation ticketing at 1,000+ transactions an hour, ERP systems, raised test coverage to 90% |
+| **Leadership** | Led teams of up to 30+, now a team of 8. Scrum, code review and mentoring |
 
 ### Stack
 
-| | |
-| :--- | :--- |
-| **Languages** | Go, PHP |
-| **Frameworks** | Laravel, Echo |
-| **Data** | PostgreSQL, MySQL, Redis, Kafka, Elasticsearch |
-| **Cloud** | AWS, Terraform, Docker, Kubernetes, GitHub Actions |
-
-**Certifications:** AWS Certified Solutions Architect – Associate · Certified ScrumMaster® (CSM) · HackerRank 5★
+```go
+var stack = map[string][]string{
+	"languages":  {"Go", "PHP", "SQL"},
+	"frameworks": {"Laravel", "Echo"},
+	"data":       {"PostgreSQL", "MySQL", "Redis", "Kafka", "Elasticsearch"},
+	"cloud":      {"AWS", "Terraform", "Docker", "Kubernetes", "GitHub Actions"},
+}
+```
 
 ---
 
@@ -37,24 +64,35 @@ For 7+ years I have worked on backend systems, mostly in travel. Today I lead a 
 | Project | What it shows |
 | :--- | :--- |
 | [go-mastery](https://github.com/itsasifme/go-mastery) | Go idioms, concurrency patterns and the standard library, with runnable examples |
-| [data-structures-algorithms](https://github.com/itsasifme/data-structures-algorithms) | Stacks, queues, linked lists, hash maps, trees, heaps, graphs and sorting in Go |
+| [data-structures-algorithms](https://github.com/itsasifme/data-structures-algorithms) | Lists, hash maps, trees, heaps, graphs and sorting in Go |
 
-**Cloud**
-
-| Project | What it shows |
-| :--- | :--- |
-| [terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery) | Terraform on AWS with dev, staging and prod, reusable modules and S3 remote state with locking |
-| [laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local) | Laravel on a local Kubernetes cluster (kind) with one command: php-fpm, queue worker, scheduler, MySQL, Redis |
-
-**PHP & Laravel**
+**Cloud & Kubernetes**
 
 | Project | What it shows |
 | :--- | :--- |
-| [laravel-passport-personal-token-api](https://github.com/itsasifme/laravel-passport-personal-token-api) | Laravel 12 API with Passport and role-based access, Docker, Kubernetes and a CI pipeline |
-| [laravel-sanctum-auth-api](https://github.com/itsasifme/laravel-sanctum-auth-api) | Laravel 12 API with Sanctum tokens, role-based access and PHPUnit tests |
-| [php-design-patterns](https://github.com/itsasifme/php-design-patterns) | Creational, structural and behavioral patterns in PHP, each with a demo |
-| [php-solid-principles](https://github.com/itsasifme/php-solid-principles) | SOLID principles with a bad and a good example for each |
+| [terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery) | AWS with Terraform: dev, staging and prod, reusable modules, S3 remote state |
+| [laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local) | Laravel on a local kind cluster with one command, with CI that runs on kind |
 
----
+**Backend & Laravel**
 
-[itsasif.me](https://itsasif.me) · [LinkedIn](https://linkedin.com/in/itsasifme) · [HackerRank](https://www.hackerrank.com/profile/itsasifme)
+| Project | What it shows |
+| :--- | :--- |
+| [p2p-wallet](https://github.com/itsasifme/p2p-wallet) | No double spends: row locks, idempotency keys and money in integer cents |
+| [laravel-sanctum-auth-api](https://github.com/itsasifme/laravel-sanctum-auth-api) | Laravel 12 API with roles, Docker, PHPUnit, Larastan and CI |
+| [php-design-patterns](https://github.com/itsasifme/php-design-patterns) | Creational, structural and behavioral patterns, each with a demo |
+
+### Now
+
+- Adding ALB, ECS Fargate and RDS to terraform-aws-mastery
+- Writing more Go concurrency examples in go-mastery
+
+<details>
+<summary><b>Earlier work</b></summary>
+
+<br/>
+
+- Aviation ticketing handling 1,000+ transactions an hour
+- ERP systems
+- Raised test coverage to 90%
+
+</details>
