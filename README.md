@@ -52,7 +52,7 @@ Production systems I design and lead at Adventure Dhaka Ltd.
 | **[skyticket.jp](https://skyticket.jp) · Airline booking** | Lead backend architect. Airline search and booking through NDC and GDS, for a major Japanese online travel agency |
 | **skyticket.jp · Hotel platform** | Hotel content and booking services in Go, with search on Elasticsearch and events on Kafka |
 | **Microservices migration** | Moving a large monolith to microservices with Laravel, Go and AWS |
-| **Cloud infrastructure** | AWS infrastructure as code with Terraform, and services running on Kubernetes |
+| **Cloud infrastructure** | AWS infrastructure as code with Terraform, services on Kubernetes deployed with Argo CD, and CI/CD with GitHub Actions |
 | **Team leadership** | Led teams of up to 30+ engineers. Scrum (CSM®), code review and mentoring |
 
 <details>
