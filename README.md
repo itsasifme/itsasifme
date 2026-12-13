@@ -8,6 +8,8 @@
 
 [![Website](https://img.shields.io/badge/itsasif.me-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itsasif.me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6TTcuMTE5IDIwLjQ1MkgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==)](https://linkedin.com/in/itsasifme) [![HackerRank 5 stars in Problem Solving and SQL](https://img.shields.io/badge/HackerRank-5★_Problem_Solving_·_SQL-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/itsasifme)
 
+📍 Dhaka, Bangladesh · 🕒 UTC+6 · 🤝 Open to remote and on-site roles
+
 </div>
 
 > 🚀 I build scalable web applications that stay fast and correct under heavy traffic, and the cloud infrastructure they run on. 7+ years in backend engineering, much of it on large online travel platforms, and I've led teams of up to 30+ engineers.
@@ -55,6 +57,16 @@
 </td>
 </tr>
 </table>
+
+## 🏆 Awards
+
+<div align="center">
+
+| 🌟 Best Employee Award | 🤝 Best Integrity Award | 👥 Best Teamwork Award |
+|:---:|:---:|:---:|
+| Adventure Dhaka Ltd · Feb 2024 | Adventure Dhaka Ltd · Jul 2024 | Adventure Dhaka Ltd · Jul 2023 |
+
+</div>
 
 ---
 
