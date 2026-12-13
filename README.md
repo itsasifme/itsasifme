@@ -59,11 +59,11 @@
 
 ## 💼 Work
 
-**Assistant Manager, Engineering** at Adventure Dhaka Ltd · lead backend architect for [skyticket.jp](https://skyticket.jp) · cloud infrastructure and SRE for a global payment gateway
+**Assistant Manager, Engineering** at Adventure Dhaka Ltd · lead backend architect for [skyticket.jp](https://skyticket.jp) and [skyticket.com](https://skyticket.com) · cloud infrastructure and SRE for their global payment gateway
 
 | Project | My role and what it does |
 | :--- | :--- |
-| 💳 **Global payment gateway** | Cloud infrastructure and SRE for a global payment gateway: keeping it reliable, observable and ready to scale |
+| 💳 **skyticket · Global payment gateway** | Cloud infrastructure and SRE for the payment gateway behind [skyticket.jp](https://skyticket.jp) and [skyticket.com](https://skyticket.com): keeping it reliable, observable and ready to scale |
 | ✈️ **[skyticket.jp](https://skyticket.jp) · Airline booking** | Airline search and booking through NDC and GDS, for a major Japanese online travel agency |
 | 🏨 **skyticket.jp · Hotel platform** | Hotel content and booking services in Go, with search on Elasticsearch and events on Kafka |
 | 🧩 **Microservices migration** | Moving a large monolith to microservices with Laravel, Go and AWS |
