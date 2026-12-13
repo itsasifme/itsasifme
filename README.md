@@ -4,13 +4,15 @@
 
 ## Hi, I'm Md Asif Rahman
 
-**Assistant Manager, Engineering · Backend Architect** at Adventure Dhaka Ltd
+### Cloud-Infra & Backend Engineer
+
+Assistant Manager, Engineering at Adventure Dhaka Ltd
 
 [![Website](https://img.shields.io/badge/itsasif.me-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itsasif.me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsasifme) [![HackerRank](https://img.shields.io/badge/HackerRank-5★-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/itsasifme)
 
 </div>
 
-> I've spent 7+ years building backend systems for travel booking, and I've led engineering teams of up to 30+ people. Today I'm the lead backend architect for [skyticket.jp](https://skyticket.jp), a major Japanese online travel agency.
+> I've spent 7+ years building backend systems for travel booking and the AWS infrastructure they run on, and I've led engineering teams of up to 30+ people. Today I'm the lead backend architect for [skyticket.jp](https://skyticket.jp), a major Japanese online travel agency.
 
 <div align="center">
 
