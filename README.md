@@ -12,7 +12,7 @@
 
 </div>
 
-> 🚀 I build scalable web applications for high-traffic platforms, and the cloud infrastructure they run on. 7+ years in backend engineering, much of it on large online travel platforms, and I've led teams of up to 30+ engineers.
+> 🚀 Hi! I'm a backend engineer who also enjoys the cloud side of things. For 7+ years I've built and run busy travel booking sites, working mostly with Go, Laravel, AWS and Kubernetes. I've also led teams of up to 30+ engineers.
 
 ## ⚡ What I'm good at
 
