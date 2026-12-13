@@ -132,9 +132,9 @@ Creational, structural and behavioral design patterns, each with a runnable demo
 </td>
 <td width="50%" valign="top">
 
-**[data-structures-algorithms](https://github.com/itsasifme/data-structures-algorithms)**<br/>
-Lists, hash maps, trees, heaps, graphs and sorting, written from scratch in Go.<br/><br/>
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![DSA](https://img.shields.io/badge/-DSA-334155?style=flat-square)
+**[php-solid-principles](https://github.com/itsasifme/php-solid-principles)**<br/>
+SOLID principles in PHP, with a bad and a good example for each, built around a payment system.<br/><br/>
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![SOLID](https://img.shields.io/badge/-SOLID-334155?style=flat-square)
 
 </td>
 </tr>
