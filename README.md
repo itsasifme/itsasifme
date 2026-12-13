@@ -91,7 +91,7 @@
 <tr>
 <td width="50%" valign="top">
 
-🐹 **[go-mastery](https://github.com/itsasifme/go-mastery)**<br/>
+<img src="assets/go.svg" alt="Go" height="16" /> **[go-mastery](https://github.com/itsasifme/go-mastery)**<br/>
 Go idioms, concurrency patterns and the standard library, with runnable examples.<br/><br/>
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Concurrency](https://img.shields.io/badge/-Concurrency-334155?style=flat-square)
 
