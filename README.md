@@ -49,7 +49,7 @@ I've led engineering teams of up to 30+ people, and I'm the lead backend archite
 ```go
 var stack = map[string][]string{
 	"languages":  {"Go", "PHP", "SQL"},
-	"frameworks": {"Laravel", "Echo"},
+	"frameworks": {"Laravel", "Gin"},
 	"data":       {"PostgreSQL", "MySQL", "Redis", "Kafka", "Elasticsearch"},
 	"cloud":      {"AWS", "Terraform", "Docker", "Kubernetes", "GitHub Actions"},
 }
