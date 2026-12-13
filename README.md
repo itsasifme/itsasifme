@@ -38,19 +38,19 @@
 <table align="center">
 <tr>
 <td align="center" width="33%">
-<img src="assets/aws-saa.png" alt="AWS Certified Solutions Architect – Associate badge" height="120" /><br/><br/>
-<b>AWS Certified Solutions Architect – Associate</b><br/>
-<sub>Amazon Web Services</sub>
+<a href="https://www.credly.com/badges/71e32194-32b0-46d5-b529-55a19a27ded7/public_url"><img src="assets/aws-saa.png" alt="AWS Certified Solutions Architect – Associate badge" height="120" /></a><br/><br/>
+<b><a href="https://www.credly.com/badges/71e32194-32b0-46d5-b529-55a19a27ded7/public_url">AWS Certified Solutions Architect – Associate</a></b><br/>
+<sub>Amazon Web Services · <a href="https://www.credly.com/badges/71e32194-32b0-46d5-b529-55a19a27ded7/public_url">Verify on Credly</a></sub>
 </td>
 <td align="center" width="33%">
-<img src="assets/scrum-alliance.svg" alt="Scrum Alliance logo" height="120" /><br/><br/>
-<b>Certified ScrumMaster® (CSM)</b><br/>
-<sub>Scrum Alliance</sub>
+<a href="https://app.badgecert.com/public/badges/biacjbdk"><img src="assets/scrum-alliance.svg" alt="Scrum Alliance logo" height="120" /></a><br/><br/>
+<b><a href="https://app.badgecert.com/public/badges/biacjbdk">Certified ScrumMaster® (CSM)</a></b><br/>
+<sub>Scrum Alliance · <a href="https://app.badgecert.com/public/badges/biacjbdk">Verify on BadgeCert</a></sub>
 </td>
 <td align="center" width="33%">
 <a href="https://www.hackerrank.com/certificates/058979d5bc61"><img src="assets/hackerrank.svg" alt="HackerRank logo" height="120" /></a><br/><br/>
 <b><a href="https://www.hackerrank.com/certificates/058979d5bc61">SQL (Advanced)</a></b><br/>
-<sub>HackerRank</sub>
+<sub>HackerRank · Credential ID <a href="https://www.hackerrank.com/certificates/058979d5bc61">058979D5BC61</a></sub>
 </td>
 </tr>
 </table>
