@@ -62,9 +62,9 @@
 
 <div align="center">
 
-| 🌟 Best Employee Award | 🤝 Best Integrity Award | 👥 Best Teamwork Award |
-|:---:|:---:|:---:|
-| Adventure Dhaka Ltd · Feb 2024 | Adventure Dhaka Ltd · Jul 2024 | Adventure Dhaka Ltd · Jul 2023 |
+| 🥈 Silver Award, Best Survival | 🤝 Best Integrity Award | 🌟 Best Employee Award | 👥 Best Teamwork Award |
+|:---:|:---:|:---:|:---:|
+| All Hands FY 25–26 · Jul 2026 | Adventure Dhaka Ltd · Jul 2024 | Adventure Dhaka Ltd · Feb 2024 | Adventure Dhaka Ltd · Jul 2023 |
 
 </div>
 
