@@ -172,6 +172,6 @@ SOLID principles in PHP, with a bad and a good example for each, built around a 
 
 <div align="center">
 
-<samp>☁️ Backend meets cloud · <a href="https://itsasif.me">itsasif.me</a></samp>
+<h3><samp>☁️ Backend meets cloud · <a href="https://itsasif.me">itsasif.me</a></samp></h3>
 
 </div>
