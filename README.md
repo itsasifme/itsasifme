@@ -65,7 +65,7 @@
 | Project | My role and what it does |
 | :--- | :--- |
 | 💳 **skyticket · Global payment gateway** | Cloud infrastructure and SRE for the payment gateway behind [skyticket.jp](https://skyticket.jp) and [skyticket.com](https://skyticket.com). **PCI DSS compliant.** AWS, Terraform, Kubernetes, Docker and Argo CD, with vulnerability scanning in Tenable |
-| ✈️ **[skyticket.jp](https://skyticket.jp) · Airline booking** | Airline search and booking through NDC and GDS, for a major Japanese online travel agency |
+| ✈️ **[skyticket.jp](https://skyticket.jp) · Airline booking** | Airline search and booking through GDS and NDC providers such as Amadeus, Travelport and Farelogix, for a major Japanese online travel agency |
 | 🏨 **skyticket.jp · Hotel platform** | Hotel content and booking services in Go, with search on Elasticsearch and events on Kafka |
 | 🧩 **Microservices migration** | Moving a large monolith to microservices with Laravel, Go and AWS |
 | ☁️ **Cloud infrastructure** | AWS infrastructure as code with Terraform, services on Kubernetes deployed with Argo CD, and CI/CD with GitHub Actions |
