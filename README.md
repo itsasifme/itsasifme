@@ -19,7 +19,7 @@
 | 📈 **Scalable web applications** | Services built for 100,000+ concurrent users, like the airline and hotel booking platform at [skyticket.jp](https://skyticket.jp) |
 | 🧩 **System design and architecture** | Moving a large monolith to microservices with Laravel, Go and AWS, using Kafka for events and Elasticsearch for search |
 | ☁️ **Cloud infrastructure and SRE** | Running the cloud and reliability side of a global payment gateway. Terraform, Kubernetes, Argo CD and GitHub Actions on AWS, at work and in [terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery) and [laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local) |
-| 🛡️ **Security and compliance** | Running a PCI DSS payment environment, with vulnerability scanning and fixes through Tenable |
+| 🛡️ **Security and compliance** | Keeping a payment gateway **PCI DSS compliant**, with vulnerability scanning and fixes through Tenable |
 | 🔒 **Correct systems under load** | Row locks, idempotency keys and integer money in [p2p-wallet](https://github.com/itsasifme/p2p-wallet) |
 | <img src="assets/go.svg" alt="Go" height="14" /> **Concurrency in Go** | [go-mastery](https://github.com/itsasifme/go-mastery), a deep dive into goroutines, channels and sync |
 | 👥 **Leading engineering teams** | Led teams of up to 30+ engineers, as a Certified ScrumMaster® |
@@ -64,7 +64,7 @@
 
 | Project | My role and what it does |
 | :--- | :--- |
-| 💳 **skyticket · Global payment gateway** | Cloud infrastructure and SRE for the payment gateway behind [skyticket.jp](https://skyticket.jp) and [skyticket.com](https://skyticket.com), built to PCI DSS. AWS, Terraform, Kubernetes, Docker and Argo CD, with vulnerability scanning in Tenable |
+| 💳 **skyticket · Global payment gateway** | Cloud infrastructure and SRE for the payment gateway behind [skyticket.jp](https://skyticket.jp) and [skyticket.com](https://skyticket.com). **PCI DSS compliant.** AWS, Terraform, Kubernetes, Docker and Argo CD, with vulnerability scanning in Tenable |
 | ✈️ **[skyticket.jp](https://skyticket.jp) · Airline booking** | Airline search and booking through NDC and GDS, for a major Japanese online travel agency |
 | 🏨 **skyticket.jp · Hotel platform** | Hotel content and booking services in Go, with search on Elasticsearch and events on Kafka |
 | 🧩 **Microservices migration** | Moving a large monolith to microservices with Laravel, Go and AWS |
