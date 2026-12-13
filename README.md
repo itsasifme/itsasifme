@@ -26,7 +26,7 @@ I build backend systems for travel booking at scale.
 
 **Assistant Manager, Engineering · Backend Architect** at Adventure Dhaka Ltd.
 
-I've led engineering teams of up to 30+ people, and today I lead a team of 8. I'm the lead backend architect for [skyticket.jp](https://skyticket.jp), a major Japanese online travel agency. We build airline (NDC and GDS) and hotel services, and we're moving them from a monolith to microservices with Laravel, Go and AWS.
+I've led engineering teams of up to 30+ people, and I'm the lead backend architect for [skyticket.jp](https://skyticket.jp), a major Japanese online travel agency. We build airline (NDC and GDS) and hotel services, and we're moving them from a monolith to microservices with Laravel, Go and AWS.
 
 <div align="center">
 
@@ -42,7 +42,7 @@ I've led engineering teams of up to 30+ people, and today I lead a team of 8. I'
 | :--- | :--- |
 | **Travel systems** | Airline booking through NDC and GDS, hotel content, search with Elasticsearch, events with Kafka |
 | **Architecture** | Microservices migration with Laravel, Go and AWS |
-| **Leadership** | Led teams of up to 30+, now a team of 8. Scrum, code review and mentoring |
+| **Leadership** | Led teams of up to 30+ engineers. Scrum, code review and mentoring |
 
 ### Stack
 
