@@ -44,7 +44,6 @@ Production systems I design and lead at Adventure Dhaka Ltd.
 | :--- | :--- |
 | **Aviation ticketing** | Built a ticketing system that handled 1,000+ transactions an hour |
 | **ERP systems** | Built business ERP modules |
-| **Quality** | Raised test coverage to 90% |
 
 </details>
 
