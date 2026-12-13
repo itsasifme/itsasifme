@@ -18,7 +18,7 @@
 | :--- | :--- |
 | 📈 **Scalable web applications** | Services built for 100,000+ concurrent users, like the airline and hotel booking platform at [skyticket.jp](https://skyticket.jp) |
 | 🧩 **System design and architecture** | Moving a large monolith to microservices with Laravel, Go and AWS, using Kafka for events and Elasticsearch for search |
-| ☁️ **Cloud infrastructure, end to end** | Terraform, Kubernetes, Argo CD and GitHub Actions on AWS, at work and in [terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery) and [laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local) |
+| ☁️ **Cloud infrastructure and SRE** | Running the cloud and reliability side of a global payment gateway. Terraform, Kubernetes, Argo CD and GitHub Actions on AWS, at work and in [terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery) and [laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local) |
 | 🔒 **Correct systems under load** | Row locks, idempotency keys and integer money in [p2p-wallet](https://github.com/itsasifme/p2p-wallet) |
 | <img src="assets/go.svg" alt="Go" height="14" /> **Concurrency in Go** | [go-mastery](https://github.com/itsasifme/go-mastery), a deep dive into goroutines, channels and sync |
 | 👥 **Leading engineering teams** | Led teams of up to 30+ engineers, as a Certified ScrumMaster® |
@@ -59,10 +59,11 @@
 
 ## 💼 Work
 
-**Assistant Manager, Engineering** at Adventure Dhaka Ltd · lead backend architect for [skyticket.jp](https://skyticket.jp)
+**Assistant Manager, Engineering** at Adventure Dhaka Ltd · lead backend architect for [skyticket.jp](https://skyticket.jp) · cloud infrastructure and SRE for a global payment gateway
 
 | Project | My role and what it does |
 | :--- | :--- |
+| 💳 **Global payment gateway** | Cloud infrastructure and SRE for a global payment gateway: keeping it reliable, observable and ready to scale |
 | ✈️ **[skyticket.jp](https://skyticket.jp) · Airline booking** | Airline search and booking through NDC and GDS, for a major Japanese online travel agency |
 | 🏨 **skyticket.jp · Hotel platform** | Hotel content and booking services in Go, with search on Elasticsearch and events on Kafka |
 | 🧩 **Microservices migration** | Moving a large monolith to microservices with Laravel, Go and AWS |
