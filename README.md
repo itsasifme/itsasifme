@@ -102,5 +102,3 @@
 <p align="center"><a href="https://itsasif.me"><img src="https://img.shields.io/badge/Full_details_on-itsasif.me-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Full details on itsasif.me" /></a></p>
 
 </details>
-
-<p align="center"><sub>Animated emoji from <a href="https://github.com/googlefonts/noto-emoji">Noto Emoji</a> by Google, CC BY 4.0</sub></p>
