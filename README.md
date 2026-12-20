@@ -22,6 +22,12 @@
 
 </div>
 
+**Recent impact**
+
+- ⚡ **800 ms → 200 ms** API response time after moving skyticket services from PHP to Go with concurrency
+- 🟢 **99.9% uptime** on EKS with ALB, WAF, Route 53, auto scaling and rolling updates
+- 💰 **30% lower AWS storage costs** by moving rarely used data to S3 Glacier and Glacier Deep Archive
+
 ## <img src="assets/emoji/laptop.gif" alt="" height="28" align="absmiddle" /> Experience
 
 ### <img src="assets/logo-adventure.png" alt="" height="26" align="absmiddle" /> Adventure Dhaka Ltd
