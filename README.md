@@ -12,7 +12,7 @@
 
 </div>
 
-> Web apps and APIs, from idea to production. I design the architecture, run the cloud infrastructure and automate delivery, most recently for travel-booking platforms with millions of users.
+> Web apps and APIs, from idea to production. I design the architecture, run the cloud infrastructure and automate delivery, currently for travel-booking platforms with millions of users.
 
 <div align="center">
 
