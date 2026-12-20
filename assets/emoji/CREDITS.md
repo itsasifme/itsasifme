@@ -8,6 +8,5 @@ I resized them to 64 × 64 GIFs for the profile README.
 | :--- | :--- |
 | wave.gif | 👋 Waving hand |
 | tools.gif | 🛠️ Hammer and wrench |
-| gear.gif | ⚙️ Gear |
 | trophy.gif | 🏆 Trophy |
 | laptop.gif | 💻 Laptop |
