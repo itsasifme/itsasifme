@@ -2,7 +2,7 @@
 
 <img src="assets/banner.webp" alt="Lead Backend and Cloud Engineer with 7+ years. Go, Laravel, AWS and Kubernetes." width="100%" />
 
-## Hi, I'm Md. Asif Rahman 👋
+## Hi, I'm Md. Asif Rahman <img src="assets/emoji/wave.gif" alt="" height="32" align="absmiddle" />
 
 ### Lead Backend & Cloud Engineer · Go · Laravel · AWS · Kubernetes · 7+ years
 
@@ -20,7 +20,7 @@
 
 </div>
 
-## 🛠 Projects
+## <img src="assets/emoji/tools.gif" alt="" height="28" align="absmiddle" /> Projects
 
 #### <img src="https://cdn.simpleicons.org/go" alt="" height="18" align="absmiddle" /> Go
 
@@ -39,13 +39,13 @@
 - **[php-design-patterns](https://github.com/itsasifme/php-design-patterns)**: Creational, structural and behavioral design patterns, each with a runnable demo.
 - **[php-solid-principles](https://github.com/itsasifme/php-solid-principles)**: SOLID principles in PHP, with a bad and a good example for each.
 
-## 🧰 Tech stack
+## <img src="assets/emoji/gear.gif" alt="" height="28" align="absmiddle" /> Tech stack
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=go,php,laravel,aws,terraform,docker,kubernetes,githubactions,mysql,redis,elasticsearch,kafka,nginx,linux,prometheus,grafana&perline=16" alt="Go, PHP, Laravel, AWS, Terraform, Docker, Kubernetes, GitHub Actions, MySQL, Redis, Elasticsearch, Kafka, NGINX, Linux, Prometheus and Grafana" />
 </p>
 
-## 🏅 Certifications
+## <img src="assets/emoji/trophy.gif" alt="" height="28" align="absmiddle" /> Certifications
 
 <table align="center">
 <tr>
@@ -68,7 +68,7 @@
 </table>
 
 <details>
-<summary><b>💼 Experience</b></summary>
+<summary><b><img src="assets/emoji/laptop.gif" alt="" height="22" align="absmiddle" /> Experience</b></summary>
 
 <br/>
 
@@ -102,3 +102,5 @@
 <p align="center"><a href="https://itsasif.me"><img src="https://img.shields.io/badge/Full_details_on-itsasif.me-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Full details on itsasif.me" /></a></p>
 
 </details>
+
+<p align="center"><sub>Animated emoji from <a href="https://github.com/googlefonts/noto-emoji">Noto Emoji</a> by Google, CC BY 4.0</sub></p>
