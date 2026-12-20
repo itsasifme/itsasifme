@@ -22,9 +22,22 @@
 
 ## 🛠 Projects
 
-- <img src="assets/go.svg" alt="Go" height="14" /> **Go:** [go-mastery](https://github.com/itsasifme/go-mastery), concurrency patterns and the standard library with runnable examples
-- ☸️ **Cloud and Kubernetes:** [terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery) · [laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local) · [laravel-passport-personal-token-api](https://github.com/itsasifme/laravel-passport-personal-token-api) (EKS with Argo CD)
-- 🐘 **Laravel:** [p2p-wallet](https://github.com/itsasifme/p2p-wallet) (no double spend) · [laravel-sanctum-auth-api](https://github.com/itsasifme/laravel-sanctum-auth-api) · [php-design-patterns](https://github.com/itsasifme/php-design-patterns) · [php-solid-principles](https://github.com/itsasifme/php-solid-principles)
+#### <img src="https://cdn.simpleicons.org/go" alt="" height="18" align="absmiddle" /> Go
+
+- **[go-mastery](https://github.com/itsasifme/go-mastery)**: Go idioms, concurrency patterns and the standard library, with runnable examples.
+
+#### <img src="https://cdn.simpleicons.org/kubernetes" alt="" height="18" align="absmiddle" /> Cloud and Kubernetes
+
+- **[terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery)**: AWS with Terraform: dev, staging and prod, reusable modules and S3 remote state.
+- **[laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local)**: Laravel on a local Kubernetes cluster with one command, with CI that runs on kind.
+- **[laravel-passport-personal-token-api](https://github.com/itsasifme/laravel-passport-personal-token-api)**: Laravel API deployed to EKS with Kustomize and Argo CD.
+
+#### <img src="https://cdn.simpleicons.org/laravel" alt="" height="18" align="absmiddle" /> Laravel and PHP
+
+- **[p2p-wallet](https://github.com/itsasifme/p2p-wallet)**: A wallet that can't double spend: row locks, idempotency keys and money in integer cents.
+- **[laravel-sanctum-auth-api](https://github.com/itsasifme/laravel-sanctum-auth-api)**: Laravel API with roles, Docker, PHPUnit, Larastan and a full CI pipeline.
+- **[php-design-patterns](https://github.com/itsasifme/php-design-patterns)**: Creational, structural and behavioral design patterns, each with a runnable demo.
+- **[php-solid-principles](https://github.com/itsasifme/php-solid-principles)**: SOLID principles in PHP, with a bad and a good example for each.
 
 ## 🧰 Tech stack
 
