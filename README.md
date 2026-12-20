@@ -36,10 +36,6 @@
 
 **Software Engineer** · *Apr 2019 – Dec 2019*
 
-<br/>
-
-<p align="center"><a href="https://itsasif.me"><img src="https://img.shields.io/badge/Full_details_on-itsasif.me-4F46E5?style=flat&logo=googlechrome&logoColor=white" alt="Full details on itsasif.me" /></a></p>
-
 ## <img src="assets/emoji/tools.gif" alt="" height="28" align="absmiddle" /> Projects
 
 #### <img src="https://cdn.simpleicons.org/go" alt="" height="18" align="absmiddle" /> Go
@@ -80,3 +76,7 @@ More on [GitHub](https://github.com/itsasifme?tab=repositories).
 </td>
 </tr>
 </table>
+
+---
+
+<p align="center"><a href="https://itsasif.me"><img src="https://img.shields.io/badge/Full_details_on-itsasif.me-4F46E5?style=flat&logo=googlechrome&logoColor=white" alt="Full details on itsasif.me" /></a></p>
