@@ -30,14 +30,14 @@
 
 - **[terraform-aws-mastery](https://github.com/itsasifme/terraform-aws-mastery)**: AWS with Terraform: dev, staging and prod, reusable modules and S3 remote state.
 - **[laravel-k8s-local](https://github.com/itsasifme/laravel-k8s-local)**: Laravel on a local Kubernetes cluster with one command, with CI that runs on kind.
-- **[laravel-passport-personal-token-api](https://github.com/itsasifme/laravel-passport-personal-token-api)**: Laravel API deployed to EKS with Kustomize and Argo CD.
 
 #### <img src="https://cdn.simpleicons.org/laravel" alt="" height="18" align="absmiddle" /> Laravel and PHP
 
 - **[p2p-wallet](https://github.com/itsasifme/p2p-wallet)**: A wallet that can't double spend: row locks, idempotency keys and money in integer cents.
-- **[laravel-sanctum-auth-api](https://github.com/itsasifme/laravel-sanctum-auth-api)**: Laravel API with roles, Docker, PHPUnit, Larastan and a full CI pipeline.
 - **[php-design-patterns](https://github.com/itsasifme/php-design-patterns)**: Creational, structural and behavioral design patterns, each with a runnable demo.
 - **[php-solid-principles](https://github.com/itsasifme/php-solid-principles)**: SOLID principles in PHP, with a bad and a good example for each.
+
+More on [GitHub](https://github.com/itsasifme?tab=repositories).
 
 ## <img src="assets/emoji/trophy.gif" alt="" height="28" align="absmiddle" /> Certifications
 
