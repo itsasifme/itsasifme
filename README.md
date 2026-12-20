@@ -61,11 +61,7 @@
 
 ### 🏢 Adventure Dhaka Ltd
 
-| Role | Dates |
-| :--- | :--- |
-| **Assistant Manager (Engineering)** | Feb 2025 – Present |
-| Senior Software Engineer (Tech Lead) | Apr 2023 – Jan 2025 |
-| Software Engineer | Jan 2023 – Mar 2023 |
+**Assistant Manager (Engineering)** · *Feb 2025 – Present*<br/>**Senior Software Engineer (Tech Lead)** · *Apr 2023 – Jan 2025*<br/>**Software Engineer** · *Jan 2023 – Mar 2023*
 
 - **Architecture:** One of the lead backend architects for [skyticket.jp](https://skyticket.jp) and [skyticket.com](https://skyticket.com).
 - **Scale:** Backend APIs for web and mobile apps serving millions of users.
@@ -78,18 +74,14 @@
 
 ### 🏢 UnlockLive IT Ltd
 
-| Role | Dates |
-| :--- | :--- |
-| **Software Engineer** | Jan 2020 – Dec 2022 |
+**Software Engineer** · *Jan 2020 – Dec 2022*
 
 - **Products:** Developed ERP systems and Amazon lead analyzers.
 - **Testing:** Achieved 90% code coverage by introducing automated testing.
 
 ### 🏢 ST Solutions International LLC
 
-| Role | Dates |
-| :--- | :--- |
-| **Software Engineer** | Apr 2019 – Dec 2019 |
+**Software Engineer** · *Apr 2019 – Dec 2019*
 
 - **Airline ticketing:** Ticketing systems for US-Bangla Airlines and Regent Airways, with 1,000+ transactions per hour.
 - **Mobile APIs:** Designed RESTful APIs for mobile apps (50k+ users).
