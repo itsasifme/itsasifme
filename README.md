@@ -12,7 +12,7 @@
 
 </div>
 
-> Web apps and APIs, from idea to production. I design the architecture, run the cloud infrastructure and automate delivery, currently for travel-booking platforms with millions of users.
+> I build scalable web apps and APIs in Go and Laravel, from idea to production. My work spans architecture, cloud infrastructure, CI/CD and GitOps, currently for travel-booking platforms with millions of users.
 
 <div align="center">
 
