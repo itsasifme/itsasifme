@@ -10,6 +10,8 @@
 
 <img src="assets/flag-bd.svg" alt="Bangladesh flag" height="12" /> Dhaka, Bangladesh · <img src="assets/flag-eu.svg" alt="EU flag" height="12" /> EU Blue Card eligible · 🌍 Open to remote work or ✈️ relocation (<img src="assets/flag-de.svg" alt="Germany flag" height="12" /> Germany preferred)
 
+🗣️ English (professional) · Bengali (native) · German (learning)
+
 </div>
 
 > I build scalable web apps and APIs in Go and Laravel, from idea to production. My work spans architecture, hands-on development, cloud infrastructure, CI/CD and GitOps, currently for travel-booking platforms with millions of users.
