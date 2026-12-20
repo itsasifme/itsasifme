@@ -67,7 +67,7 @@
 | Senior Software Engineer (Tech Lead) | Apr 2023 – Jan 2025 |
 | Software Engineer | Jan 2023 – Mar 2023 |
 
-- Lead backend architect for [skyticket.jp](https://skyticket.jp) and [skyticket.com](https://skyticket.com). Backend APIs for web and mobile apps serving millions of users.
+- One of the lead backend architects for [skyticket.jp](https://skyticket.jp) and [skyticket.com](https://skyticket.com). Backend APIs for web and mobile apps serving millions of users.
 - Moving the skyticket monolith to microservices with Laravel, Go and AWS. Airline booking through GDS and NDC, and hotel services in Go with Kafka and Elasticsearch.
 - Cloud infrastructure and SRE for the PCI DSS compliant global payment gateway, with AWS, Terraform, Kubernetes and Argo CD.
 - Joined as one of the company's first engineers, worked across 4 of its 6 development teams, and led teams of up to 30+ engineers.
