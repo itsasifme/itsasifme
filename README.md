@@ -22,7 +22,7 @@
 
 </div>
 
-**Recent impact**
+**Recent Impact**
 
 - ⚡ **800 ms → 200 ms** API response time after moving skyticket services from PHP to Go with concurrency
 - 🟢 **99.9% uptime** on EKS with ALB, WAF, Route 53, auto scaling and rolling updates
@@ -68,17 +68,17 @@ More on [GitHub](https://github.com/itsasifme?tab=repositories).
 <td align="center" width="33%">
 <a href="https://www.credly.com/badges/71e32194-32b0-46d5-b529-55a19a27ded7/public_url"><img src="assets/aws-saa.png" alt="AWS Certified Solutions Architect – Associate badge" height="100" /></a><br/><br/>
 <b>AWS Certified Solutions Architect – Associate</b><br/>
-<sub>Amazon Web Services · <a href="https://www.credly.com/badges/71e32194-32b0-46d5-b529-55a19a27ded7/public_url">Verify on Credly</a></sub>
+<sub>Amazon Web Services · Oct 2026 – Oct 2029<br/><a href="https://www.credly.com/badges/71e32194-32b0-46d5-b529-55a19a27ded7/public_url">Verify on Credly</a></sub>
 </td>
 <td align="center" width="33%">
 <a href="https://app.badgecert.com/public/badges/biacjbdk"><img src="assets/scrum-alliance.svg" alt="Scrum Alliance logo" height="100" /></a><br/><br/>
 <b>Certified ScrumMaster® (CSM)</b><br/>
-<sub>Scrum Alliance · <a href="https://app.badgecert.com/public/badges/biacjbdk">Verify on BadgeCert</a></sub>
+<sub>Scrum Alliance · Jun 2025 – Jun 2027<br/><a href="https://app.badgecert.com/public/badges/biacjbdk">Verify on BadgeCert</a></sub>
 </td>
 <td align="center" width="33%">
 <a href="https://www.hackerrank.com/certificates/058979d5bc61"><img src="assets/hackerrank.svg" alt="HackerRank logo" height="100" /></a><br/><br/>
 <b>SQL (Advanced)</b><br/>
-<sub>HackerRank · <a href="https://www.hackerrank.com/certificates/058979d5bc61">Verify on HackerRank</a></sub>
+<sub>HackerRank · Jan 2025<br/><a href="https://www.hackerrank.com/certificates/058979d5bc61">Verify on HackerRank</a></sub>
 </td>
 </tr>
 </table>
