@@ -39,12 +39,6 @@
 - **[php-design-patterns](https://github.com/itsasifme/php-design-patterns)**: Creational, structural and behavioral design patterns, each with a runnable demo.
 - **[php-solid-principles](https://github.com/itsasifme/php-solid-principles)**: SOLID principles in PHP, with a bad and a good example for each.
 
-## <img src="assets/emoji/gear.gif" alt="" height="28" align="absmiddle" /> Tech stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=go,php,laravel,aws,terraform,docker,kubernetes,githubactions,mysql,redis,elasticsearch,kafka,nginx,linux,prometheus,grafana&perline=16" alt="Go, PHP, Laravel, AWS, Terraform, Docker, Kubernetes, GitHub Actions, MySQL, Redis, Elasticsearch, Kafka, NGINX, Linux, Prometheus and Grafana" />
-</p>
-
 ## <img src="assets/emoji/trophy.gif" alt="" height="28" align="absmiddle" /> Certifications
 
 <table align="center">
