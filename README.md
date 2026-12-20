@@ -79,4 +79,4 @@ More on [GitHub](https://github.com/itsasifme?tab=repositories).
 
 ---
 
-<p align="center"><a href="https://itsasif.me"><img src="https://img.shields.io/badge/Full_details_on-itsasif.me-4F46E5?style=flat&logo=googlechrome&logoColor=white" alt="Full details on itsasif.me" /></a></p>
+<p align="center"><a href="https://itsasif.me"><img src="https://img.shields.io/badge/More_details_on-itsasif.me-4F46E5?style=flat&logo=googlechrome&logoColor=white" alt="More details on itsasif.me" /></a></p>
