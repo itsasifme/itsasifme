@@ -61,38 +61,18 @@
 </tr>
 </table>
 
-<details>
-<summary><b><img src="assets/emoji/laptop.gif" alt="" height="22" align="absmiddle" /> Experience</b></summary>
-
-<br/>
+## <img src="assets/emoji/laptop.gif" alt="" height="28" align="absmiddle" /> Experience
 
 ### <img src="assets/logo-adventure.png" alt="" height="26" align="absmiddle" /> Adventure Dhaka Ltd
 
 **Assistant Manager (Engineering)** · *Feb 2025 – Present*<br/>**Senior Software Engineer (Tech Lead)** · *Apr 2023 – Jan 2025*<br/>**Software Engineer** · *Jan 2023 – Mar 2023*
 
-- **Architecture:** One of the lead backend architects for [skyticket.jp](https://skyticket.jp) and [skyticket.com](https://skyticket.com).
-- **Scale:** Backend APIs for web and mobile apps serving millions of users.
-- **Microservices:** Moving the skyticket monolith to microservices with Laravel, Go and AWS.
-- **Airline booking:** Flight search and booking through GDS and NDC providers.
-- **Hotels:** Hotel services in Go, with Kafka and Elasticsearch.
-- **Cloud and SRE:** Cloud infrastructure for the PCI DSS compliant global payment gateway, with AWS, Terraform, Kubernetes and Argo CD.
-- **Leadership:** Led teams of up to 30+ engineers, as a Certified ScrumMaster®.
-- **Growth:** Joined as one of the company's first engineers and worked across 4 of its 6 development teams.
-
 ### <img src="assets/logo-unlocklive.png" alt="" height="26" align="absmiddle" /> UnlockLive IT Ltd
 
 **Software Engineer** · *Jan 2020 – Dec 2022*
 
-- **Products:** Developed ERP systems and Amazon lead analyzers.
-- **Testing:** Achieved 90% code coverage by introducing automated testing.
-
 ### <img src="assets/logo-st-solutions.png" alt="" height="26" align="absmiddle" /> ST Solutions International LLC
 
 **Software Engineer** · *Apr 2019 – Dec 2019*
-
-- **Airline ticketing:** Ticketing systems for US-Bangla Airlines and Regent Airways, with 1,000+ transactions per hour.
-- **Mobile APIs:** Designed RESTful APIs for mobile apps (50k+ users).
-
-</details>
 
 <p align="center"><a href="https://itsasif.me"><img src="https://img.shields.io/badge/Full_details_on-itsasif.me-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Full details on itsasif.me" /></a></p>
