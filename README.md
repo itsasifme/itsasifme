@@ -12,7 +12,7 @@
 
 </div>
 
-> Lead Backend & Cloud Engineer with 7+ years building web apps and APIs end to end. I design the architecture, run the cloud infrastructure on AWS and automate delivery, most recently for travel-booking platforms used by millions.
+> Web apps and APIs, from idea to production. I design the architecture, run the cloud infrastructure on AWS and automate delivery, most recently for travel-booking platforms used by millions.
 
 <div align="center">
 
