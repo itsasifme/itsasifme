@@ -4,9 +4,7 @@
 
 ## Hi, I'm Md. Asif Rahman <img src="assets/emoji/wave.gif" alt="" height="32" align="absmiddle" />
 
-### Lead Backend & Cloud Engineer · Go · Laravel · AWS · Kubernetes
-
-[![Website](https://img.shields.io/badge/itsasif.me-4F46E5?style=flat&logo=googlechrome&logoColor=white)](https://itsasif.me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6TTcuMTE5IDIwLjQ1MkgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==)](https://linkedin.com/in/itsasifme) [![HackerRank 5 stars in Problem Solving and SQL](https://img.shields.io/badge/HackerRank-5★_Problem_Solving_·_SQL-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/itsasifme) [![Email](https://img.shields.io/badge/hello@itsasif.me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:hello@itsasif.me) <img src="https://komarev.com/ghpvc/?username=itsasifme&style=flat&color=4F46E5&label=Profile+views" alt="Profile views" />
+[![Website](https://img.shields.io/badge/itsasif.me-4F46E5?style=flat&logo=googlechrome&logoColor=white)](https://itsasif.me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6TTcuMTE5IDIwLjQ1MkgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==)](https://linkedin.com/in/itsasifme) [![HackerRank 5 stars in Problem Solving and SQL](https://img.shields.io/badge/HackerRank-5★_Problem_Solving_·_SQL-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/itsasifme) [![Email](https://img.shields.io/badge/hello@itsasif.me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:hello@itsasif.me)
 
 <img src="assets/flag-bd.svg" alt="Bangladesh flag" height="12" /> Dhaka, Bangladesh · <img src="assets/flag-eu.svg" alt="EU flag" height="12" /> EU Blue Card eligible · 💼 Open to the right role, remote or ✈️ relocation
 
@@ -59,7 +57,7 @@
 - **[php-design-patterns](https://github.com/itsasifme/php-design-patterns)**: Creational, structural and behavioral design patterns, each with a runnable demo.
 - **[php-solid-principles](https://github.com/itsasifme/php-solid-principles)**: SOLID principles in PHP, with a bad and a good example for each.
 
-More on [GitHub](https://github.com/itsasifme?tab=repositories).
+[All repositories →](https://github.com/itsasifme?tab=repositories)
 
 ## <img src="assets/emoji/trophy.gif" alt="" height="28" align="absmiddle" /> Certifications
 
