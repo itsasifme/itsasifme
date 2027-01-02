@@ -30,7 +30,7 @@
 
 ### <a href="https://adventurekk.com/adventure-bangladesh/"><img src="assets/logo-adventure.png" alt="Adventure Dhaka Ltd website" height="26" align="absmiddle" /></a> Adventure Dhaka Ltd
 
-**Assistant Manager (Engineering)** · *Feb 2025 – Present*<br/>**Tech Lead** · *Sep 2023 – Jan 2025*<br/>**Senior Software Engineer** · *Apr 2023 – Aug 2023*<br/>**Software Engineer** · *Jan 2023 – Mar 2023*
+**Assistant Manager (Engineering)** · *Feb 2025 – Present*<br/>**Senior Software Engineer (Tech Lead)** · *Sep 2023 – Jan 2025*<br/>**Senior Software Engineer** · *Apr 2023 – Aug 2023*<br/>**Software Engineer** · *Jan 2023 – Mar 2023*
 
 ### <a href="https://www.unlocklive.com/"><img src="assets/logo-unlocklive.png" alt="UnlockLive IT Ltd website" height="26" align="absmiddle" /></a> UnlockLive IT Ltd
 
